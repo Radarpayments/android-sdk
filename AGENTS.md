@@ -8,7 +8,7 @@
 ## Project overview
 
 **PAYRDR Payment SDK** is a multi-module Android library by BPC (Radarpayments).
-Root namespace: `net.payrdr.mobile.payment.sdk.*`. Current release line: **3.0.x**.
+Root namespace: `net.payrdr.mobile.payment.sdk.*`. Current release line: **3.1.x**.
 Published to Maven Central as `io.github.radarpayments:sdk-payment`, `sdk-core`, `sdk-logs`, `card-io`; the
 release AARs are also attached to GitHub releases.
 
